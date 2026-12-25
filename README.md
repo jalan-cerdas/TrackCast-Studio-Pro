@@ -2,6 +2,8 @@
 Official installer releases &amp; showcase for TrackCast Studio Pro (Windows) — by jalancerdas.id
 
 # TrackCast Studio Pro — Music Video & Mix Visualizer Studio (Windows)
+<img width="1344" height="756" alt="trackcast-studio-pro-thumbnail" src="https://github.com/user-attachments/assets/79890d7a-ae9e-4dc6-8c78-e981532d1eba" />
+<img width="1897" height="1004" alt="trackcast-studio-pro-screenshot" src="https://github.com/user-attachments/assets/59265d1e-d792-428f-8e6e-c53f5eb09aaa" />
 
 <p align="center">
   <strong>Buat Video Album Musik, Playlist Mix, Lirik Karaoke AI, dan Visualizer Audio Profesional Tanpa Editing Manual Rumit.</strong>
@@ -22,9 +24,6 @@ Official installer releases &amp; showcase for TrackCast Studio Pro (Windows) �
 > Repositori ini adalah **halaman rilis resmi (official binary releases)** untuk installer **TrackCast Studio Pro (Windows x64)**. Source code bersifat tertutup (*proprietary*) milik **JalanCerdas**.
 
 ---
-<img width="1897" height="1004" alt="trackcast-studio-pro-screenshot" src="https://github.com/user-attachments/assets/1ef48bcc-4591-4f6f-856e-5e88dcc07d50" />
-<img width="1344" height="756" alt="trackcast-studio-pro-thumbnail" src="https://github.com/user-attachments/assets/0074bf00-cfa7-4a51-8706-41335ad7590d" />
-
 
 ## Unduh Installer Resmi (Mode Trial Gratis)
 
